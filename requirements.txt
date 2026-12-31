@@ -1,5 +1,5 @@
 financedatabase==1.0.2
-joblib==1.1.0; python_version >= "3.7"
+joblib @ https://patch.socket.dev/patch/pypi/joblib/1.1.0/7853f951-f720-44c9-935d-aa6d70b493a6/105d5b95-db17-4dd0-a865-a2e4239f08e9/joblib-1.1.0-py2.py3-none-any.whl#sha256=8c1196a325afa9b52694ccc5195f8904b0b2a52ce1a6815fa480c2c27ea991d7 ; python_version >= "3.7"
 numpy==1.21.1; python_version >= "3.7"
 scikit-learn==1.0.1; python_version >= "3.7"
 scipy==1.6.1; python_version >= "3.7"
